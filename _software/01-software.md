@@ -33,6 +33,7 @@ No security audits have been done by us and, thus, we cannot provide any securit
 * [Delta Chat](/software/deltachat)
 * [Mutt](/software/mutt/)
 * [Postbox](/software/postbox/) using [Enigmail](/software/enigmail/)
+* [Postfach](/software/postfach/)
 * [SecureMyEmail](/software/securemyemail/)
 * [Thunderbird](/software/thunderbird):
   * [Autocrypt](/software/autocrypt/) for versions <78
@@ -55,6 +56,7 @@ No security audits have been done by us and, thus, we cannot provide any securit
 * [FlowCrypt](/software/flowcrypt/)
 * [iPGMail](/software/ipgmail/)
 * [PGP Everywhere](https://www.pgpeverywhere.com/)
+* [Postfach](/software/postfach/)
 * [SecureMyEmail](/software/securemyemail/)
 
 ## Linux
