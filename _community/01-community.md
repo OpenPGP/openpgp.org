@@ -28,6 +28,7 @@ The OpenPGP Email Summits are meetings of experts to discuss technical details a
   * [10th OpenPGP Email Summit, March 2026 in Dietzenbach (near Frankfurt)](/community/email-summit/2026/)
     * [LWN article](https://lwn.net/Articles/1072870/)
   * [11th OpenPGP Email Summit, April 2027 in Dietzenbach (near Frankfurt)](/community/email-summit/2027/)
+  * [OpenPGP Email Summit Interim, December 2026 (virtual meeting)](/community/email-summit/2026-interim/minutes/)
 
 ## Organization Missing?
 
