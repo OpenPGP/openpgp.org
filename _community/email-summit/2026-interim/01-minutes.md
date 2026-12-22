@@ -68,4 +68,4 @@ Guidance:
     * Possible draft: [draft-dkg-openpgp-compat-2026](https://datatracker.ietf.org/doc/draft-dkg-openpgp-compat-2026/)
 * Daniel H: we should generate two keys, one PQC and one P-384, and use a certificate bundle
     * Needs replacementkey draft progress?
-* RSA-4096 in OpenPGP uses PKCS#1 v1.5 and is deprecated, but use of existing keys is fine
+* RSA-4096 in OpenPGP uses PKCS#1 v1.5 and is deprecated, but use of existing keys is acceptable \[according to RFC 9580, not according to NIST - ed.\]
