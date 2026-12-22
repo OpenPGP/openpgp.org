@@ -43,7 +43,7 @@ Status of other topics:
 
 * Fingerprint verification: no progress
 * JSON: high level discussions only
-* Second device: Kai waiting for PQC availability
+* Second device: Kai waiting for PQC availability (in a stable rnp release)
 * Unobtrusive signatures: adopted by the mailmaint WG, interest by Microsoft and Apple, S/MIME may drop multipart/signed, Thunderbird has beta support but not shipping by default yet
 * Autocrypt v2: implemented in testing, see [draft-autocrypt-openpgp-v2-cert](https://datatracker.ietf.org/doc/draft-autocrypt-openpgp-v2-cert/) (works cleanly in Delta Chat, but is likely to shift choice of primary key algorithm)
 * Confidence levels: no progress
