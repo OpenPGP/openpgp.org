@@ -52,8 +52,12 @@ community:
         url: /community/
       - title: "Consulting"
         url: /community/consulting/
+  - title: "OpenPGP.org"
+    children:
       - title: "Organization"
         url: /community/organization/
+      - title: "Services"
+        url: /community/services/
 
 # contact
 contact:
