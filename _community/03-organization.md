@@ -6,7 +6,7 @@ excerpt: "The OpenPGP Organization"
 
 ## The OpenPGP Organization
 
-The OpenPGP Organization operates a [/community/services/](group of network services) on behalf of the OpenPGP community.
+The OpenPGP Organization operates a [group of network services](/community/services/) on behalf of the OpenPGP community.
 It is governed by a [constitution](http://gitlab.com/keys.openpgp.org/governance/constitution.md) and aims to represent anyone working on or with OpenPGP.
 
 ### The Voting Body and Board
