@@ -6,7 +6,7 @@ main:
   - title: "Software"
     url: /software/
 
-  - title: "Community/Consulting"
+  - title: "Community"
     url: /community/
 
   - title: "Contact"
@@ -46,12 +46,10 @@ software:
 
 # community
 community:
-  - title: "Community/Consulting"
+  - title: "Community"
     children:
       - title: "Community"
         url: /community/
-      - title: "Consulting"
-        url: /community/consulting/
   - title: "OpenPGP.org"
     children:
       - title: "Organization"
